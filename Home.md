@@ -14,11 +14,11 @@ Welcome to the ssse2015-5 wiki!
 
 ## Pic of our persona-
 
-## Pics of our design- http://i1378.photobucket.com/albums/ah110/bingram9/image1%201_zpsuwmoxgvh.jpg
-* Adoption page- [URL=http://s1378.photobucket.com/user/bingram9/media/image2%201_zpseczzjmdl.jpg.html][IMG]http://i1378.photobucket.com/albums/ah110/bingram9/image2%201_zpseczzjmdl.jpg[/IMG][/URL]
-* Home/Sea Feed/Profile Part 1- 
-* Profile Part 2- 
-* Accessories- 
+## Pics of our design- 
+* Adoption page- http://i1378.photobucket.com/albums/ah110/bingram9/image1%201_zpsuwmoxgvh.jpg
+* Home/Sea Feed/Profile Part 1- http://i1378.photobucket.com/albums/ah110/bingram9/image2%201_zpseczzjmdl.jpg
+* Profile Part 2- http://i1378.photobucket.com/albums/ah110/bingram9/image3_zpss2iwqbin.jpg
+* Accessories- http://i1378.photobucket.com/albums/ah110/bingram9/image4_zpsgt03caks.jpg
 
 
 ## Presentation 
