@@ -14,7 +14,7 @@ Welcome to the ssse2015-5 wiki!
 
 ## Pic of our persona-
 
-## Pics of our design- 
+## Pics of our design- http://i1378.photobucket.com/albums/ah110/bingram9/image1%201_zpsuwmoxgvh.jpg
 * Adoption page- 
 * Home/Sea Feed/Profile Part 1- 
 * Profile Part 2- 
