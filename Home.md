@@ -10,7 +10,8 @@ Welcome to the ssse2015-5 wiki!
 
 ## Tweetpitch- In Reef Life, customize your oyster friend, get updates on your reef and buddies, all while watching your oyster's life unfold! #newyorksea-ty
 
-## Icon-![](http://i1378.photobucket.com/albums/ah110/bingram9/reeflife_zps2pe8jmn8.png)
+## Icon-
+![](http://i1378.photobucket.com/albums/ah110/bingram9/reeflife_zps2pe8jmn8.png)
 
 ## Try out our mobile web site-
 
