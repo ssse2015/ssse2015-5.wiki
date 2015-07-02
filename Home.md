@@ -25,3 +25,4 @@ Welcome to the ssse2015-5 wiki!
 
 
 ## Presentation 
+https://docs.google.com/presentation/d/1gXGjvr94EAY5ulZS65c4epWMych5mHE3mpwigOSrAk0/edit?usp=sharing
