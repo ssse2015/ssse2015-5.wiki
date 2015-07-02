@@ -12,7 +12,7 @@ Welcome to the ssse2015-5 wiki!
 
 ## Try out our mobile web site-
 
-## Pic of our persona-
+## Pic of our persona- http://i1378.photobucket.com/albums/ah110/bingram9/Mobile%20Uploads/IMAG1979_zps7b11a630.jpg
 
 ## Pics of our design- 
 * Adoption page- http://i1378.photobucket.com/albums/ah110/bingram9/image1%201_zpsuwmoxgvh.jpg
