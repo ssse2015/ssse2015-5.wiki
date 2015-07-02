@@ -15,11 +15,10 @@ Welcome to the ssse2015-5 wiki!
 ## Pic of our persona-
 
 ## Pics of our design- 
-* Adoption page-C:\Users\SSSE2015\Downloads
-* Home/Sea Feed/Profile Part 1- https://mail.google.com/mail/u/0/?ui=2&ik=bf594be32e&view=fimg&th=14e4c5f9e758c02b&attid=0.2&disp=inline&safe=1&attbid=ANGjdJ8vuNc7sjJxwqYQLHkH2L_C9KAykgBnQGciIcQEddlGzfWQUumi29vlR1rIxp4DYDqUacKdQdQB8Dv87Z9bkVVAJyN0n52eCgItNHbbrMOzpR5lUg5KX_Rv_Tg&ats=1435800474628&rm=14e4c5f9e758c02b&zw&sz=w1342-h547
-* Profile Part 2- https://mail.google.com/mail/u/0/?ui=2&ik=bf594be32e&view=fimg&th=14e4c5f9e758c02b&attid=0.4&disp=inline&safe=1&attbid=ANGjdJ8xfNQKpXw_woNi6wUs-usdzL9Of8Uy0_K3XdzyBNsNUmE9r6HDkEKYgj4bHyi-yHWnX_MqZn7lmQRd1m3EWS7UlbjLs-jdQ1L_kqoWKgvSmUw_z1UGneTZrN0&ats=1435800474628&rm=14e4c5f9e758c02b&zw&sz=w1342-h547
-* Accessories- https://mail.google.com/mail/u/0/?ui=2&ik=bf594be32e&view=fimg&th=14e4c5f9e758c02b&attid=0.6&disp=inline&safe=1&attbid=ANGjdJ99jOW3o_3z5pk9CrQ5VveKhN3r3W5wOkkNGT_Pc_PCPp5zOQOalKna8Jsk4QBvz9YG1XwvOVZf_4cY2ZvQ_kLHxkHI5l2YmQLIUUC-EI5XeEU-VusYF9SKJ6E&ats=1435800474628&rm=14e4c5f9e758c02b&zw&sz=w1342-h547
-
+* Adoption page- 
+* Home/Sea Feed/Profile Part 1- 
+* Profile Part 2- 
+* Accessories- 
 
 
 ## Presentation 
