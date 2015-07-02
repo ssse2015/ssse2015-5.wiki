@@ -6,7 +6,7 @@ Welcome to the ssse2015-5 wiki!
 
 ## Description- A social media project created to raise awareness and money for the Billion Oyster Project. This app is based on the concept of "Adopt-An-Oyster" where users will be given a digital oyster avatar which represents a real one which will be placed in the New York City harbor. Restaurants that serve oysters will also be able to sponsor a reef to show their support for the cause, while being able to advertise their business. Users will be able to customize their oysters for a small amount of money which will be donated to the Billion Oyster Project. The "Sea Feed" gives the user updates on what is going on in other reefs as well as facts about the nitrogen level, water temperature, oysters, and the Billion Oyster Project. This app allows you to care for the oysters and connect to their friends.
 
-## Benefits to the Billion Oyster Project- Our main goal for the app is by fostering an emotional connection with a digital oyster, our user will start to care about real ones. Although purchases will benefit the project, the real value is in educating the public, which has the possibility of generating a mucb more powerful force than money. 
+## Benefits to the Billion Oyster Project- Our main goal for the app is by fostering an emotional connection with a digital oyster, our user will start to care about real ones. Although purchases will benefit the project, the real value is in educating the public, which has the possibility of generating a much more powerful force than money. 
 
 ## Tweetpitch- In Reef Life, customize your oyster friend, get updates on your reef and buddies, all while watching your oyster's life unfold! #newyorksea-ty
 
