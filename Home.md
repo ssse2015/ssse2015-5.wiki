@@ -10,7 +10,8 @@ A social media project created to raise awareness and money for the Billion Oyst
 ## Benefits to the Billion Oyster Project- 
 Our main goal for the app is that by fostering an emotional connection with a digital oyster, our user will start to care about real ones. Although purchases will benefit the project, the real value is in educating the public, which has the possibility of generating a much more powerful force than money. Restaurants will also be able to donate to this cause by buying a reef. 
 
-## Tweetpitch- In Reef Life, customize your oyster friend, get updates on your reef and buddies, all while watching your oyster's life unfold! #newyorksea-ty
+## Tweetpitch- 
+In Reef Life, customize your oyster friend, get updates on your reef and buddies, all while watching your oyster's life unfold! #newyorksea-ty
 
 ## Icon-
 ![](http://i1378.photobucket.com/albums/ah110/bingram9/reeflife_zps2pe8jmn8.png)
